@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calcular IMC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="container">
+        <h1>Tabela IMC</h1>
+        <div class="resul">
+            <div>
+                <span><b>IMC</b></span>
+                <p>Menos de 18,5  </p>
+                <p>Entre 18,5 e 24,9</p>
+                <p>Entre 25,0 e 29,9</p>
+                <p>Entre 30,0 e 34,9</p>
+                <p>Entre 35,0 e 39,9</p>
+                <p>Mais de 40,0</p>
+            </div>
+            <div>
+                <span><b>Resultado</b></span>
+                <p>Abaixo do peso</p>
+                <p>Peso normal</p>
+                <p>Sobrepeso</p>
+                <p>Obesidade grau I</p>
+                <p>Obesidade grau II</p>
+                <p>Obesidade grau III</p>
+            </div>
+        </div>
+        <h3>Calcule seu IMC</h3>
+
+        <form class="form" action="">
+            <label for="">Peso (kg)</label>
+            <input type="text" id="peso" placeholder="exemplo: (80)" >
+
+            <label for="">Altura (m)</label>
+            <input type="text" id="altura" placeholder="exemplo: (1.80)" >
+
+            <!-- <label for="">label 3</label>
+            <input type="password" id="teste3" >
+
+            <label for="">label 4</label>
+            <input type="number" id="teste4" > -->
+
+            <button type="submit">Enviar</button>
+            <div class="calculo"></div>
+        </form>
+
+    </section>
+    
+    <script src="index.js"></script>
+</body>
+</html>
